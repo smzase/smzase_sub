@@ -19,5 +19,6 @@
 | [Otome Kaijuu Carameliser](./2026/Otome%20Kaijuu%20Carameliser/) | 少女怪兽焦糖味 |
 | [Rakudai Kenja no Gakuin Musou](./2026/Rakudai%20Kenja%20no%20Gakuin%20Musou/) | 落第贤者的学院无双～第二回转生，S等级开挂魔法师冒险记～ |
 | [Saijo no Osewa](./2026/Saijo%20no%20Osewa/) | 才女的侍从 在满是高岭之花的贵族学校暗中照顾（毫无生活自理能力的）学院第一大小姐 |
+| [Sekai Saikyou no Majo](./2026/Sekai%20Saikyou%20no%20Majo/) | 世界最强魔女，就此开始 |
 | [Tensei Shitara Ken Deshita](./2026/Tensei%20Shitara%20Ken%20Deshita/) | 转生成为魔剑 第二季 |
 
