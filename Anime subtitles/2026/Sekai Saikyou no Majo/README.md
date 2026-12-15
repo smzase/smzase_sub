@@ -26,6 +26,7 @@
 | EP07 | 试着建造了秘密武器！ | [下载](https://raw.githubusercontent.com/smzase/smzase_sub/main/Anime%20subtitles/2026/Sekai%20Saikyou%20no%20Majo/%5Bsmzase%5D%20Sekai%20Saikyou%20no%20Majo%20-%20S01E07.zh-hans.ass) | [下载](https://raw.githubusercontent.com/smzase/smzase_sub/main/Anime%20subtitles/2026/Sekai%20Saikyou%20no%20Majo/%5Bsmzase%5D%20Sekai%20Saikyou%20no%20Majo%20-%20S01E07.zh-hant.ass) |
 | EP08 | 试着进行了传送！ | [下载](https://raw.githubusercontent.com/smzase/smzase_sub/main/Anime%20subtitles/2026/Sekai%20Saikyou%20no%20Majo/%5Bsmzase%5D%20Sekai%20Saikyou%20no%20Majo%20-%20S01E08.zh-hans.ass) | [下载](https://raw.githubusercontent.com/smzase/smzase_sub/main/Anime%20subtitles/2026/Sekai%20Saikyou%20no%20Majo/%5Bsmzase%5D%20Sekai%20Saikyou%20no%20Majo%20-%20S01E08.zh-hant.ass) |
 | EP09 | 试着进入了海底王国 | [下载](https://raw.githubusercontent.com/smzase/smzase_sub/main/Anime%20subtitles/2026/Sekai%20Saikyou%20no%20Majo/%5Bsmzase%5D%20Sekai%20Saikyou%20no%20Majo%20-%20S01E09.zh-hans.ass) | [下载](https://raw.githubusercontent.com/smzase/smzase_sub/main/Anime%20subtitles/2026/Sekai%20Saikyou%20no%20Majo/%5Bsmzase%5D%20Sekai%20Saikyou%20no%20Majo%20-%20S01E09.zh-hant.ass) |
+| EP10 | 试着挑战了被封印的怪物 | [下载](https://raw.githubusercontent.com/smzase/smzase_sub/main/Anime%20subtitles/2026/Sekai%20Saikyou%20no%20Majo/%5Bsmzase%5D%20Sekai%20Saikyou%20no%20Majo%20-%20S01E10.zh-hans.ass) | [下载](https://raw.githubusercontent.com/smzase/smzase_sub/main/Anime%20subtitles/2026/Sekai%20Saikyou%20no%20Majo/%5Bsmzase%5D%20Sekai%20Saikyou%20no%20Majo%20-%20S01E10.zh-hant.ass) |
 
 ## 使用字体
 
